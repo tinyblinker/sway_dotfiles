@@ -8,6 +8,11 @@ set $right l
 set $term alacritty
 set $menu fuzzel
 
+### Windows configuration
+#
+default_border pixel 3
+default_floating_border pixel 3
+
 ### Fonts configuration
 #
 font pango:JetbrainsMono Nerd Font Bold 14
