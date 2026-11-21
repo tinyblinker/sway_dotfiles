@@ -269,7 +269,7 @@ cmd_config() {
     [ -L "$RIME_DIR/double_pinyin_flypy.custom.yaml" ] \
         || rm -f "$RIME_DIR/double_pinyin_flypy.custom.yaml"
     stow --dir="$ROOT" --target="$HOME" --restow \
-        sway waybar systemd alacritty systemd_user_environment fuzzel swaync rime
+        sway waybar systemd alacritty systemd_user_environment fuzzel swaync rime bash
 
     rime_deploy
     if command -v fcitx5-remote >/dev/null 2>&1; then
