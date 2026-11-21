@@ -6,9 +6,6 @@
 [[ $- != *i* ]] && return
 
 # Helper function
-reload_bash() {
-    source ~/.bashrc
-}
 __git_branch_prompt() {
     local branch oid
     if branch=$(git symbolic-ref --quiet --short HEAD 2>/dev/null); then
