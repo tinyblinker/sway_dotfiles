@@ -15,6 +15,7 @@ __git_branch_prompt() {
     fi
 }
 
+
 # Shell opts
 shopt -s cmdhist # multi-line cmds as one history
 
@@ -25,7 +26,16 @@ alias ll='ls -l --color=auto'
 alias la='ls -al  --color=auto'
 
 # PS1 setup
-PS1='[\u@\H$(__git_branch_prompt)]\$ '
+__prompt_status() {
+    local ec=$?
+    local color='\[\e[32m\]'  # green
+    [ "$ec" -ne 0 ] && color='\[\e[31m\]' # turn red when not-equal to 0
+    PS1="[\u@\h$(__git_branch_prompt)${color}(${ec})\[\e[0m\]]\$ "
+}
+
+# Variables
+PROMPT_COMMAND=__prompt_status
+
 
 # Kbd style setting
 set -o emacs
