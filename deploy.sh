@@ -159,7 +159,7 @@ cmd_software() {
     local system_monitor=(fastfetch btop rocm-smi-lib)
     local network=(openssh firefox firewalld)
     local greeter=(greetd greetd-tuigreet)
-    local misc=(libnotify stow flatpak ripgrep sops age)
+    local misc=(libnotify stow flatpak ripgrep sops age man-pages)
 
     log info "update system"
     "${SUDO[@]}" pacman -Syu --noconfirm
