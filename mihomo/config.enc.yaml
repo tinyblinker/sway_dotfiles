@@ -2,12 +2,12 @@
 proxy-providers:
     AI云边-sub:
         type: http
-        url: ENC[AES256_GCM,data:HhVrzwqrMkfdUi+nZvUkO23T1ZLJ/IiSPluWXMvDkUJljW1/IwoIFdWgsFiuvD/hWE1eVK/nRj+VfZiIbGIUJ1zYcJlVlWquaYIXyf21JGs+OhY=,iv:LRAclwiOHumH/oCLI5tTuJMSJS86QsYKbfY55uFhdwE=,tag:sg8B8fiK/526Z2fE+TzpRw==,type:str]
+        url: ENC[AES256_GCM,data:kQk3mqbNYXS5MJLuvyOEHL0zio0hz79x6iRoq8PWRN7ife5sYWlQ4PUODe1xESaqWRS8Ubdc6g/93bxLh3G2AFmJPGkODwl4+A4g8Flawd+Lfg==,iv:FyiiD3DstW00KpaPsaw7oD8kNXmmpDA9zffHpzdOfZI=,tag:Hdsy26VutoedYZAkKHkakA==,type:str]
         path: ./providers/AI云边.yaml
         interval: 86400
         health-check:
             enable: true
-            url: ENC[AES256_GCM,data:WgUuXacZz4dTgAzGgsYGlfB2i6xasoRzh52g53cPBWXJW5zyQQ==,iv:mWocf1vC8TBVS4JBmWEKS8+LctyOawaChd17Qk7N5rI=,tag:Wyxq8Ioa6fhhclsgYPwGkg==,type:str]
+            url: ENC[AES256_GCM,data:FDsU/JC1FGm97WJ97T8HhdPUfuRgo0+RlxE6me3lueK3RK38yw==,iv:/gEfAvd04yNGk5nBvRoUTr3bsg5hIm/ZDL/ZxLKhbYA=,tag:mcxHM4NOVw5/+VO8Ebr/zw==,type:str]
             interval: 1800
             timeout: 5000
         proxy: DIRECT
@@ -22,13 +22,13 @@ rule-providers:
         interval: 86400
         behavior: domain
         format: mrs
-        url: ENC[AES256_GCM,data:gWpeAs4Oz0JBeMemVJQpCgqFDMKO3n36K/ariu8XGsS48ufgtvRKxFR7HMBbRLLWWA9UEMi8bZZy8JZUyAx3SupbBr+1RnSFwWl4Vj7nfA0AJw==,iv:eCowd552Jhg/nrpuHO7taFS/YBlG0DavQOevy/2V+Cg=,tag:c4N5FYpUXOSmWVjKixdJXA==,type:str]
+        url: ENC[AES256_GCM,data:1EXFQ3ex55JPvGIVENScgLmaGdtzYB/kjF8dgPUjCyBEhakWRcG1MgpyfeK+mPPW438O1xPmeOjbBPpl9lA7q4DVGnpDpqKuSELgnvKqP7Ufwg==,iv:5MTQxEXTk92ldokMD4p1UmJM4Y2+WiUCFbBbLD/8m2U=,tag:decMDEtVx9nnjj5VHqDgWg==,type:str]
     geolocation-!cn:
         type: http
         interval: 86400
         behavior: domain
         format: mrs
-        url: ENC[AES256_GCM,data:Ow7ia1sh9ImeTRWhgH49sTUnvyDFyu78G74QfhQRzUzUz/YwvpvKjMiwV8tmPhN5Oo5qHZHf6L+HSyiw/9uDW+0x/nOjhNnHm1atVS3T7X5jD52DzPJb/xAgfAZ0J88=,iv:ReNjrT2mfq/RZvpQXdAVRKz1r1TO3o9YQ70A9v7P2bw=,tag:P08o1o/zLpQkQrjvb6O+lg==,type:str]
+        url: ENC[AES256_GCM,data:oG/z+shvA7Q53Y8xdzg6JMPy/ZpoGVzJ/2oi0mbIaiydbTooEQ2bc6490tf/R8j8zk+LzkD7OdgEFlCEuKVq4cW5UsW6jFEQVuPGVm96jsStCz3JRpmGvIYkbJVENv0=,iv:nbA1HUq0eaiSjKgAmHlzrbYadfW991Q2rcfPhE10jZU=,tag:0035N38dY4n4MTx+EQnJBg==,type:str]
 # ---- General ----
 mixed-port: 7897
 allow-lan: false
@@ -40,7 +40,7 @@ tcp-concurrent: true
 find-process-mode: strict
 # ---- External controller / dashboard ----
 external-controller: 127.0.0.1:9097
-secret: ENC[AES256_GCM,data:+djmQrH9w1h4T7pr,iv:hTbKDXieaSj23EKJa4KxDqRnCSPQkFWWJDcrvgTfGAI=,tag:jbHKdKxo6qASw/FxHxAhJg==,type:str]
+secret: ENC[AES256_GCM,data:9qUMa/PuDUE9shCB,iv:pFfaL0idi+w4QA/ez6Vn/ML52N09JmzDv9ejHPesf8o=,tag:/JhhSkbE0FrX9rvMZ2QD4w==,type:str]
 external-controller-cors:
     allow-private-network: true
     allow-origins:
@@ -202,9 +202,9 @@ dns:
     # node domains are resolved via the provider DoH (sealed by sops)
     proxy-server-nameserver-policy:
         +.yz168.cc:
-            - ENC[AES256_GCM,data:jGXqMhglT71GzFiLfrcgicwKR1UIJiDOnyeepTFtIFitWMhiH5yQXElKW4/yXxg1QwJeSU/p1qDgX2MqNHvcIrmOKTqSYV9wGq+px4amj8iZtRIqZ1KtwWkw0csiMUgTa88=,iv:3joO1w3L79mdlcqc4uckwJiBGMV4s9+wb+5Trer/dQg=,tag:+0jcMw/RmQWF7ks1EOiZ+g==,type:str]
+            - ENC[AES256_GCM,data:X0/P6X75FlkPtGtqIG66Z5nrSinwuS94lKRk1kSem10tS3hDlZxRfyvpcmkDUL0ZXz0ZXzQzGjwPOwhX4QcFapf5jBzHckKwg/hfMDsxBXMdQQWmE+fFTq/Xxok4XS3HObs=,iv:SBHh2+cqPU5sgJdL6VVBv7XcMzeGesNzGmgEoOta/CM=,tag:8lJIpGqIWjKL5MNLg+jpug==,type:str]
         +.iyong.com:
-            - ENC[AES256_GCM,data:gP3EoKsoAXRknwcaawWf9yXW/6O3Arn/UQ+HsDeitBRS7ib2D/7F3f8YMe9sLpJkcvVoVWwZUY0JoSibXHIjJ8w9PUFEK1xVUzzauxEJU0BecKvANBPj0O98rMWZBvy2DM0=,iv:qzl0WIwE8akz1FnvJ0cIZ4uLUwAUzZB3xsI4J0tDJsw=,tag:vloqdHPCAeXQgDFOIESvzg==,type:str]
+            - ENC[AES256_GCM,data:xNPU5lcvi7z3cp5hV5X1MhS1RNq9Sw14T80+usQtCWIkYz644BSjiGWdkGG6a+mX+JrnsnfppgC3a+kA+LM5NgntKIDh9EAxIxRSQfBtKNQzUcuGMafOItCWK8JNJMy3BZk=,iv:BTOcj/0cTZMt545oyvJDtL4OGsINjyoIG+M99IJUYlo=,tag:O1iPsXG47i3jGSk/EiNlIA==,type:str]
 # ---- Proxy groups ----
 proxy-groups:
     - name: AI云边
@@ -227,13 +227,13 @@ proxy-groups:
       type: url-test
       use:
         - AI云边-sub
-      url: ENC[AES256_GCM,data:dxpqkT1doZ4ti2GupdDtu2kTc/zxmtmkY2xXEm7WeSqfacR7ag==,iv:4n3aDtVGIBaM2zNAjAmkkf/Wfsp6psGyB4PfvdTGGr8=,tag:kQONzfu3p90drKdeh3IxHg==,type:str]
+      url: ENC[AES256_GCM,data:Xe9HYJNrMarEZxiBlPTQ9H8J2OsoQUVqrOXfOH3+FPU9lXVEDw==,iv:UZ8uU5MpjKcGRKgLHHvqoEpbHbRUhtTPt5yOLTOec60=,tag:TlezJxaVdBTKqJLnkaUEcA==,type:str]
       interval: 1800
     - name: "\U0001F52F故障转移"
       type: fallback
       use:
         - AI云边-sub
-      url: ENC[AES256_GCM,data:a7CYI4kePf/H2h745rhmQ0tySH83DU9EnckYooXbZsMLMC0z9w==,iv:G9xQZKBC66ExGM4jCliYl9yvNrrIurqbSGbRVh9s+JY=,tag:2y9EWo9EqTxwhn/qIO8LYQ==,type:str]
+      url: ENC[AES256_GCM,data:qPeqObCJs0XnDcueo/uZgdZ7IZJ266MvsgOPRQi/WNWxmoaIMA==,iv:Rqkbkn5hlsV/xNepXJwbf0cfO2fSbDSO+/7iuFZRpGo=,tag:1T0wfd4kg8E2IxmeeFtD2Q==,type:str]
       interval: 1800
     - name: "\U0001F525ChatGPT"
       type: select
@@ -243,7 +243,7 @@ proxy-groups:
       type: url-test
       use:
         - AI云边-sub
-      url: ENC[AES256_GCM,data:R61E4rkE0+7apcWfk0NqN9g9gJBBEs+gch1RYzMjfIO29S7z,iv:kVy0cIEz6Qif+5X6nVQVgtxfyqFG6fX7yDyZ5bkC6jg=,tag:cvGHlDoOac5Eb+Esm33Tgg==,type:str]
+      url: ENC[AES256_GCM,data:ONnY+9wT5s35rAwNekd1Zz9xg1k3ZCQs5oky0shp8Byngvo2,iv:mCuEDhpiXjfc7znNt/e4rklrbz0Vrzc99fu2ECY4N5k=,tag:wOamAu+jEpSG6EK9IU6ZPg==,type:str]
       interval: 600
       tolerance: 50
       filter: (?i)港|hk|hongkong
@@ -251,7 +251,7 @@ proxy-groups:
       type: url-test
       use:
         - AI云边-sub
-      url: ENC[AES256_GCM,data:rSgjXnc2FbtLmdHyhxeR4/XRZXTJL4PA3qoUp9th9OCtjqy7,iv:YoB2PiO4X4wWcnoQyl9rHJ5RaqWXLW9awJ6Hc0t6cFA=,tag:O12j/qpUHK7UGiLopdyAhw==,type:str]
+      url: ENC[AES256_GCM,data:95hbKYDpxW/doyZCK3Zc7yRbrbg/T/NeCOkQNr5OXsFDxHjC,iv:mgRQF0iQDD81Wkc01bKvqYdBxNhJYf6g2yNGFNqI3ZI=,tag:E5YFoUPVthepLbXaLSp/Eg==,type:str]
       interval: 600
       tolerance: 50
       filter: (?i)日|jp|japan
@@ -259,7 +259,7 @@ proxy-groups:
       type: url-test
       use:
         - AI云边-sub
-      url: ENC[AES256_GCM,data:tHYMGlhGsnM6meFWSmmghJzegDmldr4aVhhR65Vx/9EM/5bd,iv:o5oNcFgbIfAh+zmwuK1GsjIKXflW0J2hLL+nRk0loSw=,tag:2CI0AKVTTcQkS9+vNwpxKg==,type:str]
+      url: ENC[AES256_GCM,data:ZZeJKaUwFGtsFU5SWf37vEEZAxoptL1Cr0WsQGYvKFwiDcsq,iv:Px3yf3zmjaoH9udHl0j9L3gEL+M0sPrc9kPi397lRyo=,tag:RzEAsP9DWnJuFbEgsmPE3Q==,type:str]
       interval: 600
       tolerance: 50
       filter: (?i)韩|kr|korea
@@ -267,7 +267,7 @@ proxy-groups:
       type: url-test
       use:
         - AI云边-sub
-      url: ENC[AES256_GCM,data:p78c+ezFeGS+fU/vMWyAvvthAgYalb+846DZ6naLvfE7WNnr,iv:t6c8FDO2++5XEbVxTdZF2Z02MaRYkMH7HcWP+7YTc40=,tag:dcEjSTmfrB8vLucc8g9Q6A==,type:str]
+      url: ENC[AES256_GCM,data:0KIHaw/c1bgqmtmVFl9vVseSleuv2foQWFS/hBGIUcJAnF3U,iv:b1RNJBsYwnzVIsA3yFrR4QZgfX19B3Xs+MXKmJ7l9ZI=,tag:DItyL5f75nFNgkLG8IbFWw==,type:str]
       interval: 600
       tolerance: 50
       filter: (?i)新|sg|singapore
@@ -275,7 +275,7 @@ proxy-groups:
       type: url-test
       use:
         - AI云边-sub
-      url: ENC[AES256_GCM,data:GcB2LYZXEseof87XPh0S+Zs6egsVDMHVFOo9STwru1bHaygA,iv:h4dEHTfcuiyEbAaHofKDDM17IVV4YQ3VncT4en7Yjuc=,tag:YpXIk978gBjo8UhxOGE1jg==,type:str]
+      url: ENC[AES256_GCM,data:pofKJl8zrp7otMWl9jSEXb8sZWk4MhrPQu3j8vBj/8hLErsQ,iv:8P9F38bN+H2Mp2+ugpdQIgj9Hhi/3CNrGglYVcSEALs=,tag:x/QFg9N8VJOo7ymynsFd4Q==,type:str]
       interval: 600
       tolerance: 50
       filter: (?i)美|us|united states
@@ -283,7 +283,7 @@ proxy-groups:
       type: url-test
       use:
         - AI云边-sub
-      url: ENC[AES256_GCM,data:P+4ngQGeNpkesz3bwukRTvawVut/w3sB75AvghVR+4YOphzN,iv:CjKVucEmOEIB42ETOs/JbBAfR93tAChdHNuYaJAG+wA=,tag:uMHLiNP1H5crixgBi8TZ9A==,type:str]
+      url: ENC[AES256_GCM,data:FIRkNRlMM9ZYwedVencptQn3r5h2Z0D+JORTmyGl1RxqeV//,iv:BeuOv3+k6okqIkqSYBqCvSGran+TvdFMt4nb+jlyytw=,tag:bpfeWtTvHHLxhQiZMR+S0w==,type:str]
       interval: 600
       tolerance: 50
       filter: (?i)德|de|germany
@@ -291,7 +291,7 @@ proxy-groups:
       type: url-test
       use:
         - AI云边-sub
-      url: ENC[AES256_GCM,data:rPEmvHHqCJc672Twevv2kybsThcmNjDbnfazfahdi5iJ+S10,iv:VAOfuFKRvA4yYSf7VvE7iaFhoElT3Q1qwLExhU9x8uU=,tag:CfDfNYSFZDqwTDmdFq8Fxw==,type:str]
+      url: ENC[AES256_GCM,data:Mtm2N/NQSWD0iQlcUNRM3K6y92idkVZDhI744xCCewaK5Hf3,iv:AlrGPLCAY/ouXazQs/84H2fC6OATubBa9uaj6cdBC8U=,tag:csJvi2y7QjY/jVHQomsJXw==,type:str]
       interval: 600
       tolerance: 50
       filter: (?i)法|fr|france
@@ -544,14 +544,14 @@ sops:
     age:
         - enc: |
             -----BEGIN AGE ENCRYPTED FILE-----
-            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBvdWNrWjRIRU5uTXhpblJv
-            U1ZVandQSXFLdDAvMU1LYkJXNDZZNHRralNrCk5lQzV5VW5VS1FlbWdkaks3aEYw
-            NW43K0lVN2pYWWI5akxHK210N21iQk0KLS0tIDVqaldNNDM0WHpFMDk1UDdlSFRF
-            VFR2Vk5TZHlreXg5YmM4QncrbGs4WHMKkRARG/wDXKoyvg5JgK/5eBlNPL2ykeAp
-            vksYI5Uo1WD898wKsfcxoBZdb4Q7cD1hFPyyMLpWTkjr3ftoc7Hvjg==
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBpdXBoRmNidVJ0SWRNVWVn
+            UzRIYTZHeHJ2ajFGMzUyRWlpNk9oWWI2ZjBvCmw1UytwM3krZk02aExWb3RSTlBK
+            SG5BdkhiUTBuRCtndXZKcGtvZy9FQVEKLS0tIG8zUjJkczFSZjJuVHBNTk9rN3Er
+            TzUvSXgrVWhoWFh2Nk9tUFdkeUQ4bE0K3BrnY84B3+iJgEh5jEmxnpk6g5Ikaybm
+            nP5FHKD5m7hXoiq/0MmboxQVB6DE01GpyIFBBUwkTH4HH21lSkZ73w==
             -----END AGE ENCRYPTED FILE-----
           recipient: age1z6fyqmyt2ja2qkz6u2tm00dnwatgnpfkmx4zm4nu3avlc3tx4gfshw40h0
     encrypted_regex: ^(url|secret|\+\.yz168\.cc|\+\.iyong\.com)$
-    lastmodified: "2026-10-03T16:52:05Z"
-    mac: ENC[AES256_GCM,data:pdAM9/qFusRZVvlQvUldzcfOEEo3K6S7z0VaEAf/s4d9nSJOcGSN2vxvfzWusD5vbLw7CQN8b3zP+ieVA8obJF7WOrKywawPU4vfX0Dg1MVKvVE58VAqlNODbDaSXwqXd75iMn6LRcWihGyRJkOFQe3dpzk5rzTxa2wpYQPJBzE=,iv:yZVjT+jsX/LCLIWKjJ8ZIf4KA0zPoGHRIPZMUbaMITg=,tag:W3Jy8JVjJJZWYZfWPbGdIQ==,type:str]
+    lastmodified: "2026-12-03T09:05:33Z"
+    mac: ENC[AES256_GCM,data:pPiQwwSUJLCeoXdmibb/2ROamBZLySXz6/7LrZBN3u+CXN9D4SRPu3YAuXbTyihG3Y9L5SmipY1NWep63NlxtpVeZyvlvIkGLBsY9qBMDiXDweNqPWQ4f2aJFKAlEYQ6ib+ylIlph4GkDTU3NticXub/gkionir59LKVQXiiKP8=,iv:Ftm1keFCy6mtAvUAl1zVn4baqFJ09ji6C7Rj/yXjzg8=,tag:gq+KdXkp+W8Dl1B7e0rCsQ==,type:str]
     version: 3.13.3
